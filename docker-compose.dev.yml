@@ -34,7 +34,7 @@ services:
   # Optional trace viewer: docker compose -f docker-compose.dev.yml --profile tracing up -d
   # UI on http://localhost:16686, OTLP/HTTP on port 4318.
   jaeger:
-    image: jaegertracing/jaeger:2.22.0
+    image: jaegertracing/jaeger:2.23.0
     profiles: [tracing]
     ports:
       - '16686:16686'
